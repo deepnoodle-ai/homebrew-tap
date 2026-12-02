@@ -1,13 +1,20 @@
 # DeepNoodle Homebrew Tap
 
-Homebrew formulae for DeepNoodle tools.
+Homebrew formulae and casks for DeepNoodle tools.
 
 ## Install
 
 ```bash
+brew install --cask deepnoodle-ai/tap/mobius-developer
 brew install deepnoodle-ai/tap/mobius
 brew install deepnoodle-ai/tap/noodlespy
 ```
+
+## Available Casks
+
+| Cask | Description |
+|------|-------------|
+| `mobius-developer` | Agentic development environment for macOS (Apple Silicon) |
 
 ## Available Formulae
 
@@ -22,4 +29,4 @@ brew install deepnoodle-ai/tap/noodlespy
 brew upgrade mobius
 ```
 
-Formulae are updated automatically when new versions are released.
+Formulae and casks are updated automatically when new versions are released. Mobius Developer updates itself in-app (`auto_updates true`).
