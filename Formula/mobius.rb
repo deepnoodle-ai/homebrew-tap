@@ -1,26 +1,26 @@
 class Mobius < Formula
   desc "CLI for the Mobius agent automation platform"
   homepage "https://mobiusops.com/"
-  version "0.11.1"
+  version "0.12.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/deepnoodle-ai/mobius/releases/download/v0.11.1/mobius-darwin-arm64"
-      sha256 "1d9b3af1902ae505d31ab4e7b725bd8a263de70e3b4852fcdc1ec8994d4132c2"
+      url "https://github.com/deepnoodle-ai/mobius/releases/download/v0.12.0/mobius-darwin-arm64"
+      sha256 "33c2cefa24726f5cd081fbd8daa6fe4edc86777255d01c8f0d4982b0e2e8b442"
     else
-      url "https://github.com/deepnoodle-ai/mobius/releases/download/v0.11.1/mobius-darwin-amd64"
-      sha256 "1b090d2379af7c44d7a40c10d9b8f020eaa758d330a7ba2b2dd910c72c83596e"
+      url "https://github.com/deepnoodle-ai/mobius/releases/download/v0.12.0/mobius-darwin-amd64"
+      sha256 "56df69b75d85247ccf7971783c71c7da10773899ed34aeeb8ddd68f6202b4725"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/deepnoodle-ai/mobius/releases/download/v0.11.1/mobius-linux-arm64"
-      sha256 "89acd149ccc370c4d61a228b184192212827725535d16e99bf667ed019905f9a"
+      url "https://github.com/deepnoodle-ai/mobius/releases/download/v0.12.0/mobius-linux-arm64"
+      sha256 "9460b0a3f5d1128e41b61a2df626a4d89bdb3b613c45f00f39235b1c35dedeb1"
     else
-      url "https://github.com/deepnoodle-ai/mobius/releases/download/v0.11.1/mobius-linux-amd64"
-      sha256 "d8ad115fa83cba03cdf6d5c57bfeecf0c03f3af7dc7dd642e7f41fd90be1e753"
+      url "https://github.com/deepnoodle-ai/mobius/releases/download/v0.12.0/mobius-linux-amd64"
+      sha256 "5bfc00e4bc96902e884ec8761921d128fb7f30e4f4167fe62a034d67ae263fcc"
     end
   end
 
@@ -30,6 +30,6 @@ class Mobius < Formula
   end
 
   test do
-    assert_match "0.11.1", shell_output("#{bin}/mobius --version 2>&1")
+    assert_match "0.12.0", shell_output("#{bin}/mobius --version 2>&1")
   end
 end
