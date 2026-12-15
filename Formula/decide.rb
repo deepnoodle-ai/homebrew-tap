@@ -5,21 +5,21 @@
 class Decide < Formula
   desc "Ask typed questions about your data and get answers with probabilities"
   homepage "https://github.com/deepnoodle-ai/decide"
-  version "0.6.1"
+  version "0.7.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/deepnoodle-ai/decide/releases/download/v0.6.1/decide_darwin_amd64.tar.gz"
-      sha256 "a866992dae4eb70c492b6bae904e6d02ab053be5881883c18f970c6b3f4fa805"
+      url "https://github.com/deepnoodle-ai/decide/releases/download/v0.7.0/decide_darwin_amd64.tar.gz"
+      sha256 "0db0f75cc31f794475e7c0d268ef04bbecdaba8edc71836c9b79afe38b01f316"
 
       define_method(:install) do
         bin.install "decide"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/deepnoodle-ai/decide/releases/download/v0.6.1/decide_darwin_arm64.tar.gz"
-      sha256 "7c9479f57e602307420eb988e79b3ecce84a1d7ba3d9c2eb73f31a3f9c4d4c7e"
+      url "https://github.com/deepnoodle-ai/decide/releases/download/v0.7.0/decide_darwin_arm64.tar.gz"
+      sha256 "f101402171fc190634fcd79852419cedfd8f39eaed1ff6a227fdbef1596e08bc"
 
       define_method(:install) do
         bin.install "decide"
@@ -29,15 +29,15 @@ class Decide < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deepnoodle-ai/decide/releases/download/v0.6.1/decide_linux_amd64.tar.gz"
-      sha256 "cfde5775f231fadefbf5ac44540b0a3d3a97280af54d02eab1e558bbf9c5aefd"
+      url "https://github.com/deepnoodle-ai/decide/releases/download/v0.7.0/decide_linux_amd64.tar.gz"
+      sha256 "ad630030714d4d560f58edc6ab1e1ef1d30496257c2da1f4a520f099cd126ff6"
       define_method(:install) do
         bin.install "decide"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deepnoodle-ai/decide/releases/download/v0.6.1/decide_linux_arm64.tar.gz"
-      sha256 "b8a268772d7de6b41c5d42dd028c0b0d218591a48b6121bff573636ffd6e55df"
+      url "https://github.com/deepnoodle-ai/decide/releases/download/v0.7.0/decide_linux_arm64.tar.gz"
+      sha256 "2b391848ca82feaad51e432de7b2d467811835d1cddf18f13bba76cafa69086b"
       define_method(:install) do
         bin.install "decide"
       end
