@@ -5,21 +5,21 @@
 class Dashi < Formula
   desc "A terminal coding agent"
   homepage "https://github.com/deepnoodle-ai/dashi"
-  version "0.35.0"
+  version "0.36.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/deepnoodle-ai/dashi/releases/download/v0.35.0/dashi_darwin_amd64.tar.gz"
-      sha256 "b4b9b9c4e8b4fe4b0d7ee8ab6694796ab6f9e4486fb0d89a14f23a1e9e8160da"
+      url "https://github.com/deepnoodle-ai/dashi/releases/download/v0.36.0/dashi_darwin_amd64.tar.gz"
+      sha256 "361d03467730b8edd68ae83ca9722f9761d38cfc08ce7c3b1b73e09f94a42b3f"
 
       define_method(:install) do
         bin.install "dashi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/deepnoodle-ai/dashi/releases/download/v0.35.0/dashi_darwin_arm64.tar.gz"
-      sha256 "3b2a595eab644402264bfc3fd4ece03e3875c842783e69e2178c476a51af82fa"
+      url "https://github.com/deepnoodle-ai/dashi/releases/download/v0.36.0/dashi_darwin_arm64.tar.gz"
+      sha256 "f5410db1b2307e3cb9870b7c129cc487e27929cee2bde6bb1bb50fb91dd4e41f"
 
       define_method(:install) do
         bin.install "dashi"
@@ -29,15 +29,15 @@ class Dashi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deepnoodle-ai/dashi/releases/download/v0.35.0/dashi_linux_amd64.tar.gz"
-      sha256 "396d875d5547ca343d9495d283401bd821d2265f1f924d8e800e30a1a90240c4"
+      url "https://github.com/deepnoodle-ai/dashi/releases/download/v0.36.0/dashi_linux_amd64.tar.gz"
+      sha256 "cd3015ae61f3cd1255a02e8999c3e454612b52fc1246b2e6eecec8c924af5ddd"
       define_method(:install) do
         bin.install "dashi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/deepnoodle-ai/dashi/releases/download/v0.35.0/dashi_linux_arm64.tar.gz"
-      sha256 "8b4c1fd1cd7091103f658b4294168f26dcec3b95aa5dfdc2167891eb0833b145"
+      url "https://github.com/deepnoodle-ai/dashi/releases/download/v0.36.0/dashi_linux_arm64.tar.gz"
+      sha256 "973205f5640633ae1d1d3b6e13d42461e6c5ad512ec6afec52d66a30ccba162b"
       define_method(:install) do
         bin.install "dashi"
       end
