@@ -1,8 +1,8 @@
 # Written by mobius-developer-release cask (scripts/release.sh publish) for each Mobius Developer
 # release. Change the template in the mobius-developer repository, not this file.
 cask "mobius-developer" do
-  version "0.13.0"
-  sha256 "46144f58334880f2c688d24ffeb4b5b2cd166133e494e3264a1ddf27882ffe0b"
+  version "0.13.1"
+  sha256 "e550ad09d7aa77fa328cc51a4e78dc837d915f30a330aff517be3a01a37b5fa3"
 
   url "https://releases.deepnoodle.ai/mobius-developer/releases/#{version}/Mobius-Developer-#{version}-darwin-arm64.dmg"
   name "Mobius Developer"
