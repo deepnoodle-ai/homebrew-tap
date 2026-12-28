@@ -4,7 +4,7 @@ cask "mobius-developer" do
   version "0.15.0"
   sha256 "35e697164fbc0ef0e4568d39aa8d656c7e5e479b23bc9cefdf72712eb89a474c"
 
-  url "https://releases.deepnoodle.ai/mobius-developer/releases/#{version}/Mobius-Developer-#{version}-darwin-arm64.dmg"
+  url "https://downloads.deepnoodle.ai/mobius-developer/releases/#{version}/Mobius-Developer-#{version}-darwin-arm64.dmg"
   name "Mobius Developer"
   desc "Agentic development environment for running many coding agents"
   homepage "https://deepnoodle.ai/"
